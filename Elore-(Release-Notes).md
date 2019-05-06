@@ -39,3 +39,8 @@
 * **Feature**: API parte 1 (listagem de alnos)
 * **Update**: Repaginação do layout da grid de alunos ativos
 
+| Usuario | Observacao |
+|---------|------------|
+| Pedro   | eh chato   |
+| Kelly   | eh legal   |
+
