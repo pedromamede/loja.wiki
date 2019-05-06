@@ -2,6 +2,7 @@
 
 * **FIX**: Relatorio financeiro (Alunos ativos)
 * **Feature**: API parte 2 (Cadastro de alunos)
+* **Update**: Aqui pode explicar uma mudança grande que tenha sido feita no sistema em algo que já existia que não seja nem um FIX de bug nem uma feature nova.
 
 ## Versão 7 - Data da release (01/07/2019)
 
