@@ -10,7 +10,7 @@
 
 ***
 
-**Patch 1 - 2019-01**
+**Patch 1 - Pack 2019-01**
 
 * Feature: API parte 1 (listagem de alnos)
 * Update: Repaginação do layout da grid de alunos ativos
