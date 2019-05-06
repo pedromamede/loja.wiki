@@ -1,39 +1,39 @@
-## Patch 8 - Data (01/02/2019)
+## Versão 8 - Data da release (01/02/2019)
 
 * **FIX**: Relatorio financeiro (Alunos ativos)
 * **Feature**: API parte 2 (Cadastro de alunos)
 
-## Patch 7 - Data (01/01/2019)
+## Versão 7 - Data da release (01/01/2019)
 
 * **Feature**: API parte 1 (listagem de alnos)
 * **Update**: Repaginação do layout da grid de alunos ativos
 
-## Patch 6 - Data (01/01/2019)
+## Versão 6 - Data da release (01/01/2019)
 
 * **Feature**: API parte 1 (listagem de alnos)
 * **Update**: Repaginação do layout da grid de alunos ativos
 
-## Patch 5 - Data (01/01/2019)
+## Versão 5 - Data da release (01/01/2019)
 
 * **Feature**: API parte 1 (listagem de alnos)
 * **Update**: Repaginação do layout da grid de alunos ativos
 
-## Patch 4 - Data (01/01/2019)
+## Versão 4 - Data da release (01/01/2019)
 
 * **Feature**: API parte 1 (listagem de alnos)
 * **Update**: Repaginação do layout da grid de alunos ativos
 
-## Patch 3 - Data (01/01/2019)
+## Versão 3 - Data da release (01/01/2019)
 
 * **Feature**: API parte 1 (listagem de alnos)
 * **Update**: Repaginação do layout da grid de alunos ativos
 
-## Patch 2 - Data (01/01/2019)
+## Versão 2 - Data da release (01/01/2019)
 
 * **Feature**: API parte 1 (listagem de alnos)
 * **Update**: Repaginação do layout da grid de alunos ativos
 
-## Patch 1 - Data (01/01/2019)
+## Versão 1 - Data da release (01/01/2019)
 
 * **Feature**: API parte 1 (listagem de alnos)
 * **Update**: Repaginação do layout da grid de alunos ativos
