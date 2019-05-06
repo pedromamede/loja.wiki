@@ -34,10 +34,7 @@
 * **Feature**: API parte 1 (listagem de alnos)
 * **Update**: Repaginação do layout da grid de alunos ativos
 
-## Versão 1 - Data da release (01/01/2019)
 
-* **Feature**: API parte 1 (listagem de alnos)
-* **Update**: Repaginação do layout da grid de alunos ativos
 
 | Usuario | Observacao |
 |---------|------------|
