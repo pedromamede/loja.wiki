@@ -29,7 +29,7 @@
 * **Feature**: API parte 1 (listagem de alnos)
 * **Update**: Repaginação do layout da grid de alunos ativos
 
-## Versão 2 - Data da release (01/02/2019)
+## [Versao 2 - 2019](https://github.com/pedromamede/loja/wiki/versao-1--(01-01-2019))
 
 * **Feature**: API parte 1 (listagem de alnos)
 * **Update**: Repaginação do layout da grid de alunos ativos
